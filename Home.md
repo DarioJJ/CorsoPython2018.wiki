@@ -1,1 +1,1 @@
-Welcome to the CorsoPython2018 wiki!
+Welcome to the CorsoPython2018 GitHub Edition !
